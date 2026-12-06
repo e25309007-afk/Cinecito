@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sala - Mi cine</title>
+  <link rel="stylesheet" href="Estilos/estilos.css">
+</head>
+<body>
+  <nav class="menu">
+    <div class="menu-links">
+      <a href="index.html">Inicio</a>
+      <a href="cartelera.html">Cartelera</a>
+    </div>
+    <a href="cuenta.html" class="btn-sesion">Cuenta</a>
+  </nav>
+
+  <h1 class="titulo" id="titulo-sala">Sala</h1>
+
+  <main class="sala-pagina">
+    <a href="index.html" class="volver">← Volver a las salas</a>
+    <h2 class="subtitulo" id="pelicula"></h2>
+    <div class="sala-layout">
+      <div class="sala-datos">
+      <div class="chips" id="horarios"></div>
+      <div class="pantalla">Pantalla</div>
+      <div class="asientos" id="asientos"></div>
+      <div class="leyenda"><span class="libre">Libre</span><span class="sel">Seleccionado</span><span class="ocupado">Ocupado</span></div>
+      <p class="nota" id="resumen"></p>
+      <button type="button" class="btn-entrar" id="confirmar" disabled>Reservar</button>
+      <p class="mensaje" id="mensaje" role="status"></p>
+      </div>
+      <aside class="sala-poster">
+        <div class="poster"><img id="poster-img" alt=""></div>
+      </aside>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="Codigo/comun.js" defer></script>
+  <script src="Codigo/sala.js" defer></script>
+</body>
+</html>

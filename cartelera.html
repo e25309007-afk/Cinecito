@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cartelera</title>
+  <link rel="stylesheet" href="Estilos/estilos.css">
+</head>
+<body>
+  <nav class="menu">
+    <div class="menu-links">
+      <a href="index.html">Inicio</a>
+      <a href="cartelera.html" class="activo">Cartelera</a>
+    </div>
+    <a href="cuenta.html" class="btn-sesion">Cuenta</a>
+  </nav>
+
+  <h1 class="titulo">Cartelera</h1>
+
+  <main class="ancho">
+    <div class="cartelera" id="cartelera"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="Codigo/comun.js" defer></script>
+  <script src="Codigo/cartelera.js" defer></script>
+</body>
+</html>

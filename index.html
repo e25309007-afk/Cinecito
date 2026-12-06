@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mi cine</title>
+  <link rel="stylesheet" href="Estilos/estilos.css">
+</head>
+<body>
+  <nav class="menu">
+    <div class="menu-links">
+      <a href="index.html" class="activo">Inicio</a>
+      <a href="cartelera.html">Cartelera</a>
+    </div>
+    <a href="cuenta.html" class="btn-sesion">Cuenta</a>
+  </nav>
+
+  <h1 class="titulo">Cinecito</h1>
+
+  <main>
+    <h2 class="subtitulo">Salas:</h2>
+    <div class="grid" id="salas"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="Codigo/comun.js" defer></script>
+  <script src="Codigo/inicio.js" defer></script>
+</body>
+</html>

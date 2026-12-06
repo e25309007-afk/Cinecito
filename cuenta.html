@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cuenta</title>
+  <link rel="stylesheet" href="Estilos/estilos.css">
+</head>
+<body>
+  <nav class="menu">
+    <div class="menu-links">
+      <a href="index.html">Inicio</a>
+      <a href="cartelera.html">Cartelera</a>
+    </div>
+    <a href="cuenta.html" class="btn-sesion">Cuenta</a>
+  </nav>
+
+  <h1 class="titulo">Cinecito</h1>
+
+  <main>
+    <section class="tarjeta" id="form-cuenta">
+      <h2>Cuenta</h2>
+      <div class="pestañas">
+        <button type="button" class="pestaña" data-tab="login">Iniciar sesión</button>
+        <button type="button" class="pestaña" data-tab="registro">Registrarse</button>
+      </div>
+
+      <form class="panel" id="panel-login" novalidate>
+        <div class="campo"><label for="login-correo">Correo electrónico</label>
+          <input type="email" id="login-correo" name="correo" autocomplete="email" placeholder="tucorreo@ejemplo.com"></div>
+        <div class="campo"><label for="login-clave">Contraseña</label>
+          <input type="password" id="login-clave" name="clave" autocomplete="current-password" placeholder="••••••••"></div>
+        <button type="submit" class="btn-entrar">Entrar</button>
+        <p class="mensaje error" role="alert"></p>
+        <p class="nota">¿No tienes cuenta? <button type="button" class="enlace" data-tab="registro">Regístrate</button></p>
+        <p class="nota"><button type="button" class="enlace" data-tab="recuperar">¿Olvidaste tu contraseña?</button></p>
+      </form>
+
+      <form class="panel" id="panel-recuperar" novalidate>
+        <div class="campo"><label for="rec-correo">Correo electrónico</label>
+          <input type="email" id="rec-correo" name="correo" autocomplete="email" placeholder="tucorreo@ejemplo.com"></div>
+        <button type="submit" class="btn-entrar">Enviar enlace</button>
+        <p class="mensaje error" role="alert"></p>
+        <p class="nota"><button type="button" class="enlace" data-tab="login">Volver a iniciar sesión</button></p>
+      </form>
+
+      <form class="panel" id="panel-registro" novalidate>
+        <div class="campo"><label for="reg-nombre">Nombre</label>
+          <input type="text" id="reg-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre"></div>
+        <div class="campo"><label for="reg-correo">Correo electrónico</label>
+          <input type="email" id="reg-correo" name="correo" autocomplete="email" placeholder="tucorreo@ejemplo.com"></div>
+        <div class="campo"><label for="reg-clave">Contraseña</label>
+          <input type="password" id="reg-clave" name="clave" autocomplete="new-password" placeholder="Mínimo 6 caracteres"></div>
+        <div class="campo"><label for="reg-clave2">Confirmar contraseña</label>
+          <input type="password" id="reg-clave2" name="clave2" autocomplete="new-password" placeholder="••••••••"></div>
+        <button type="submit" class="btn-entrar">Crear cuenta</button>
+        <p class="mensaje error" role="alert"></p>
+        <p class="nota">¿Ya tienes cuenta? <button type="button" class="enlace" data-tab="login">Inicia sesión</button></p>
+      </form>
+    </section>
+
+    <section class="tarjeta" id="mi-cuenta" hidden>
+      <h2 id="saludo"></h2>
+      <h3 class="subtitulo">Mis datos</h3>
+      <form id="form-editar" novalidate>
+        <div class="campo"><label for="ed-nombre">Nombre</label>
+          <input type="text" id="ed-nombre" name="nombre" autocomplete="name"></div>
+        <div class="campo"><label for="ed-clave">Nueva contraseña (opcional)</label>
+          <input type="password" id="ed-clave" name="clave" autocomplete="new-password" placeholder="Mínimo 6 caracteres"></div>
+        <div class="campo"><label for="ed-clave2">Confirmar nueva contraseña</label>
+          <input type="password" id="ed-clave2" name="clave2" autocomplete="new-password" placeholder="••••••••"></div>
+        <button type="submit" class="btn-entrar">Guardar cambios</button>
+        <p class="mensaje" role="status"></p>
+      </form>
+      <h3 class="subtitulo">Mis reservas</h3>
+      <div id="reservas"></div>
+      <p class="mensaje" id="msg-reservas" role="status"></p>
+      <button type="button" class="btn-entrar" id="salir">Cerrar sesión</button>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="Codigo/comun.js" defer></script>
+  <script src="Codigo/cuenta.js" defer></script>
+</body>
+</html>
