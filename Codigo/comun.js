@@ -36,7 +36,7 @@ async function registrar(nombre, correo, clave, clave2) {
   if (!/^\S+@\S+\.\S+$/.test(correo)) throw "Correo no válido.";
   if (clave.length < 6) throw "La contraseña debe tener al menos 6 caracteres.";
   if (clave !== clave2) throw "Las contraseñas no coinciden.";
-  const { data, error } = await db.auth.signUp({ email: correo, password: clave, options: { data: { nombre } } });
+  const { data, error } = await db.auth.signUp({ email: correo, password: clave, options: { data: { nombre }, emailRedirectTo: new URL("cuenta.html", location.href).href } });
   if (error) throw traducir(error);
   return data.session ? "ok" : "confirmar"; // "confirmar" = falta validar el correo
 }
